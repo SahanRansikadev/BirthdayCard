@@ -1,0 +1,76 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500;1,600&family=DM+Sans:wght@400;500;600;700&display=swap');
+
+:root{font-family:'DM Sans',sans-serif;color:#3B2114;background:#F5E6C8;font-synthesis:none;text-rendering:optimizeLegibility}
+*{box-sizing:border-box}
+body{margin:0;min-width:320px;min-height:100vh}
+button{font:inherit;cursor:pointer}
+.app-shell{min-height:100vh;background:#F5E6C8;color:#3B2114}
+.letter-screen{min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:40px 20px;position:relative;overflow:hidden;background:radial-gradient(ellipse at 50% 45%,#fff9ed 0%,#F5E6C8 70%)}
+.letter-screen:before,.letter-screen:after{content:"";position:absolute;width:280px;height:280px;border:1px solid rgba(59,33,20,.13);border-radius:50%;pointer-events:none}
+.letter-screen:before{left:-170px;top:12%}.letter-screen:after{right:-170px;bottom:8%}
+.tiny-stars{font-size:22px;letter-spacing:8px;margin-bottom:28px;color:#9b7658}
+.eyebrow,.card-topline,.card-bottom,.bottom-note{font-size:10px;letter-spacing:2.5px;font-weight:700}
+.letter-screen h1{font-family:'Cormorant Garamond',serif;font-size:clamp(48px,8vw,76px);font-weight:500;line-height:.94;margin:15px 0;color:#3B2114}
+h1 em,h2 em{font-weight:400;color:#9a6f4f}
+.intro{font-size:13px;line-height:1.8;max-width:310px;color:#80634d;margin:20px auto 28px}
+.envelope-button{border:0;background:none;padding:0;color:inherit;display:flex;flex-direction:column;align-items:center;gap:22px}
+.envelope{width:220px;height:148px;position:relative;filter:drop-shadow(0 15px 18px rgba(59,33,20,.13));transition:transform .3s}
+.envelope-button:hover .envelope{transform:translateY(-7px) rotate(-1deg)}
+.envelope:before{content:"";position:absolute;inset:0;background:#d6b895;border-radius:5px;z-index:1}
+.envelope-paper{position:absolute;width:180px;height:122px;background:#fffaf1;left:20px;top:-20px;z-index:0;display:grid;place-items:center;color:#9b6b4b;border:1px solid #e6d4bd}
+.envelope-flap{position:absolute;inset:0;background:#e7cfad;clip-path:polygon(0 0,100% 0,50% 65%);z-index:3}
+.envelope-front{position:absolute;inset:0;background:#d9bd99;clip-path:polygon(0 100%,0 0,50% 60%,100% 0,100% 100%);z-index:4}
+.wax-seal{position:absolute;z-index:5;left:calc(50% - 19px);top:65px;width:38px;height:38px;border-radius:50%;background:#75432f;color:#f5e6c8;display:grid;place-items:center;box-shadow:0 2px 5px #75432f55}
+.open-hint{display:flex;align-items:center;gap:8px;font-size:12px;color:#80634d}
+.bottom-note{position:absolute;bottom:24px;display:flex;align-items:center;gap:7px;color:#9a7658;font-size:9px}
+.card-screen{min-height:100vh;padding:54px 20px 35px;display:flex;flex-direction:column;align-items:center;justify-content:center;position:relative;background:radial-gradient(ellipse at center,#fff9ee 0%,#F5E6C8 75%)}
+.icon-button{width:40px;height:40px;border:1px solid #e5d2b8;background:#fffaf2;border-radius:50%;display:grid;place-items:center;color:#3B2114}
+.icon-button svg{width:18px}.card-close{position:absolute;top:20px;right:22px}
+.birthday-card{width:min(900px,100%);background:#fffaf1;border:1px solid #dfc9aa;box-shadow:0 22px 60px #56351c18;padding:24px 30px 18px;position:relative}
+.birthday-card:before{content:"";position:absolute;inset:8px;border:1px solid #eadcc8;pointer-events:none}
+.card-topline,.card-bottom{display:flex;justify-content:space-between;color:#a17c5d;font-size:9px;letter-spacing:2px;position:relative}
+.card-layout{display:grid;grid-template-columns:1fr 1fr;gap:38px;align-items:center;padding:28px 16px}
+.photo-frame{padding:10px;background:#f2e5d2;border:1px solid #dfcbb0;transform:rotate(-1deg);box-shadow:0 8px 18px #56351c14}
+.photo-frame img{display:block;width:100%;height:390px;object-fit:cover;object-position:center}
+.photo-caption{display:block;text-align:center;padding:10px 4px 3px;font-family:'Cormorant Garamond',serif;font-style:italic;font-size:15px;color:#805d43}
+.wish-copy{text-align:center;padding:5px 8px}
+.script-label{font-family:'Cormorant Garamond',serif;font-size:23px;font-style:italic;color:#9b7658}
+.wish-copy h2,.gift-heading h2{font-family:'Cormorant Garamond',serif;font-size:clamp(52px,7vw,76px);font-weight:500;line-height:.82;margin:18px 0;color:#3B2114}
+.ornament{display:flex;align-items:center;justify-content:center;gap:12px;color:#a47755;margin:23px 0}
+.ornament span{width:42px;height:1px;background:#d8bea0}
+.wish-copy p{font-family:'Cormorant Garamond',serif;font-size:18px;line-height:1.45;color:#72543e;margin:12px 0}
+.wish-copy .closing{font-style:italic;color:#9a6f4f}
+.signature{display:flex;justify-content:center;align-items:center;gap:8px;margin-top:20px;font-family:'Cormorant Garamond',serif;font-size:20px;font-style:italic;color:#8a6043}
+.card-bottom{border-top:1px solid #eadcc8;padding-top:13px;margin-top:2px}
+.card-actions{display:flex;align-items:center;justify-content:center;gap:16px;margin-top:22px;flex-wrap:wrap}
+.gift-button{display:flex;align-items:center;gap:10px;border:0;border-radius:30px;background:#3B2114;color:#fff6e9;padding:14px 23px;font-size:12px;letter-spacing:.3px;box-shadow:0 7px 18px #3b211426;transition:transform .2s,background .2s}
+.gift-button:hover{transform:translateY(-2px);background:#65432d}
+.music-toggle{display:flex;align-items:center;gap:7px;background:transparent;border:1px solid #cdb394;color:#72543e;padding:12px 16px;border-radius:30px;font-size:11px}
+.gift-screen{min-height:100vh;background:#fff; padding:24px clamp(18px,5vw,70px) 34px;color:#3B2114}
+.gift-header{display:flex;align-items:center;justify-content:space-between}
+.back-button{display:flex;align-items:center;gap:8px;background:none;border:0;color:#6d4b34;font-size:12px;padding:10px 0}
+.gift-heading{text-align:center;padding:22px 0 8px}
+.gift-heading h2{font-size:clamp(48px,6vw,66px);margin:10px 0}
+.gift-heading p{font-size:13px;color:#8b735f}
+.gift-gallery{width:min(1050px,100%);margin:30px auto;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;align-items:start}
+.gift-item{margin:0;text-align:center}
+.gift-image-wrap{height:300px;padding:12px;background:#fff;border:1px solid #eee6dc;box-shadow:0 10px 30px #3b21140d;display:flex;align-items:center;justify-content:center}
+.gift-image-wrap img{width:100%;height:100%;object-fit:contain}
+.gift-item-2{margin-top:26px}.gift-item-3{margin-top:8px}
+.gift-item p{font-family:'Cormorant Garamond',serif;font-size:19px;font-style:italic;color:#80634d}
+.gift-item p span{color:#a47755}
+.gift-footer{display:flex;justify-content:center;align-items:center;gap:8px;text-align:center;font-family:'Cormorant Garamond',serif;font-size:20px;font-style:italic;color:#9b7658;margin-top:28px}
+@media(max-width:700px){
+ .card-screen{padding:66px 14px 28px}.birthday-card{padding:20px 18px 15px}
+ .card-layout{grid-template-columns:1fr;gap:22px;padding:24px 8px}
+ .photo-frame{width:min(100%,390px);margin:0 auto}.photo-frame img{height:300px}
+ .wish-copy h2{font-size:62px}.wish-copy p{font-size:17px}
+ .card-bottom{font-size:7px;letter-spacing:1.3px}
+ .gift-gallery{grid-template-columns:1fr;max-width:430px;gap:18px;margin-top:20px}
+ .gift-item-2,.gift-item-3{margin-top:0}.gift-image-wrap{height:280px}
+ .gift-screen{padding:18px 18px 30px}.gift-heading{padding-top:26px}
+}
+@media(prefers-reduced-motion:no-preference){
+ .envelope{animation:float 3.2s ease-in-out infinite}
+ @keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-7px)}}
+}
